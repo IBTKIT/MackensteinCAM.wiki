@@ -46,4 +46,12 @@ Output
 * an *.esf ElectrodeSet file with the electrode positions 
 * an *.m MATLAB code that plots the found electrodes
 
+### Quick Start and Example
+An example of two pairs of images is provided with the source code:
+* image pair of the patient’s right: RR.jpg, RT.jpg
+* image pair of the patient’s left: LL.jpg, LT.jpg
+
+### Setup
+
+
 If you are interested in using MackensteinCAM and haven’t yet told us about it, please do so and send us an email: ws@evolunis.com We are very happy to help you get started.
