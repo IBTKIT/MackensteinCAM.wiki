@@ -59,4 +59,8 @@ Electrode markers are available in PDF format at setup/MackensteinCAMstripes.pdf
 
 For an acquisition of photographs according to the LL, LT, RR, RT scheme, markers must be applied as depicted in the following scenario in order to be detected. (This is orientation-wise. The order of strips can be arbitrary in theory.)
 
+Application of electrode markers on dummy:
 [[DummyELECTRODES.png|alt=Application of electrode markers on dummy]]
+Electrode markers assigned labels:
+[[MackensteinCAMmarkersassignment.png|alt=Electrode markers assigned labels]]
+
