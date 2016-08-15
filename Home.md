@@ -39,6 +39,18 @@ Keys
 * c - clear all points
 * r - check electrode positions. Before pressing r, set electrode stripe to check (see below). Repeat pressing to walk yourself through the electrodes.
 * [0-7, 8, 9] - set electrode stripe to check (0-7). 8: anatomical markers 9: ArUco markers
+<pre>
+ Correspondences for this setup:
+ MackensteinCAM electrode index ---- Electrode strip name
+ (0) Stripe8 0 ---- A1-A8
+ (1) Stripe8 1 ---- A9-A16
+ (2) Stripe8 2 ---- A17-A24
+ (3) Stripe8 3 ---- A25-A32
+ (4) Stripe12 0 ---- B1-B12
+ (5) Stripe12 1 ---- B13-B24
+ (6) Stripe12 2 ---- C1-C12
+ (7) Stripe12 3 ---- C13-C24
+</pre>
 * s - save currently selected electrode strip/markers
 * l - load coordinates for currently selected electrode strip/markers
 * [left mouse] - To add electrodes manually, click once on the one, then on the other image of the displayed image pair and enter desired electrode number in command line.
@@ -63,16 +75,3 @@ Application of electrode markers on dummy:
 [[DummyELECTRODES.png|alt=Application of electrode markers on dummy]]
 Electrode markers assigned labels:
 [[MackensteinCAMmarkersassignment.png|alt=Electrode markers assigned labels]]
-
-Correspondences for this setup:
-<pre>
- MackensteinCAM electrode index ---- Electrode strip name
- (0) Stripe8 0 ---- A1-A8
- (1) Stripe8 1 ---- A9-A16
- (2) Stripe8 2 ---- A17-A24
- (3) Stripe8 3 ---- A25-A32
- (4) Stripe12 0 ---- B1-B12
- (5) Stripe12 1 ---- B13-B24
- (6) Stripe12 2 ---- C1-C12
- (7) Stripe12 3 ---- C13-C24
-</pre>
