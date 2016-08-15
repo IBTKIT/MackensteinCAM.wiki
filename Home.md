@@ -58,7 +58,3 @@ For the example, the photographed chessboard of setup/MackensteinCALIBchessboard
 Electrode markers are available in PDF format at setup/MackensteinCAMstripes.pdf and must be printed on DIN A3 labels (make sure to print in the exact size) to comply with the distances of the electrodes on the strips. Print on labels and then cut with large paper cutter (guillotine), with a white border of at least a few mm remaining - as the border will not be detected otherwise.
 
 For an acquisition of photographs according to the LL, LT, RR, RT scheme, markers must be applied as depicted in the following scenario in order to be detected. (This is orientation-wise. The order of strips can be arbitrary in theory.)
-
-
-
-If you are interested in using MackensteinCAM and haven’t yet told us about it, please do so and send us an email: ws@evolunis.com We are very happy to help you get started.
