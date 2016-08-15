@@ -66,7 +66,7 @@ Electrode markers assigned labels:
 
 Correspondences for this setup:
 
-MackensteinCAM electrode index ----	Electrode strip name
+### MackensteinCAM electrode index ----	Electrode strip name
 *(0) Stripe8 0 ----	A1-A8
 *(1) Stripe8 1 ----	A9-A16
 *(2) Stripe8 2 ----	A17-A24
